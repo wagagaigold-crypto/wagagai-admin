@@ -1,0 +1,42 @@
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Red semi-circle sun (top) -->
+  <clipPath id="sunTop">
+    <rect x="30" y="10" width="140" height="55"/>
+  </clipPath>
+  <circle cx="100" cy="65" r="55" fill="#CE1126" clip-path="url(#sunTop)"/>
+
+  <!-- Horizontal gaps/stripes cutting through the sun -->
+  <rect x="25" y="32" width="150" height="6" fill="white"/>
+  <rect x="25" y="46" width="150" height="6" fill="white"/>
+
+  <!-- Red band extensions on sides (below sun, left and right of mountains) -->
+  <rect x="30" y="60" width="140" height="14" rx="0" fill="#CE1126"/>
+  <rect x="25" y="60" width="150" height="14" fill="white" opacity="0"/>
+
+  <!-- Gap below red band -->
+  <rect x="25" y="74" width="150" height="6" fill="white"/>
+
+  <!-- Lower red shapes (trapezoids on sides) -->
+  <polygon points="30,80 55,80 50,100 35,100" fill="#CE1126"/>
+  <polygon points="145,80 170,80 165,100 150,100" fill="#CE1126"/>
+
+  <!-- Yellow/gold main pyramid -->
+  <polygon points="100,42 60,108 140,108" fill="#FCDC04"/>
+
+  <!-- Black outlined triangle (right, smaller) -->
+  <polygon points="130,108 110,70 150,108" fill="white" stroke="#1C1C1C" stroke-width="2.5"/>
+
+  <!-- Red side pieces at mountain base -->
+  <polygon points="30,80 60,80 55,108 30,108" fill="#CE1126"/>
+  <polygon points="170,80 140,80 145,108 170,108" fill="#CE1126"/>
+
+  <!-- Main pyramid black outline -->
+  <polygon points="100,42 60,108 140,108" fill="none" stroke="#1C1C1C" stroke-width="2.5"/>
+
+  <!-- WAGAGAI text - black with white outline effect -->
+  <text x="100" y="138" font-family="'Arial Black', 'Impact', 'Segoe UI Black', sans-serif" font-size="28" font-weight="900" fill="#1C1C1C" text-anchor="middle" letter-spacing="2" stroke="white" stroke-width="3" paint-order="stroke">WAGAGAI</text>
+  <text x="100" y="138" font-family="'Arial Black', 'Impact', 'Segoe UI Black', sans-serif" font-size="28" font-weight="900" fill="#1C1C1C" text-anchor="middle" letter-spacing="2">WAGAGAI</text>
+
+  <!-- GOLD MINING text -->
+  <text x="100" y="162" font-family="'Arial Black', 'Impact', 'Segoe UI Black', sans-serif" font-size="18" font-weight="900" fill="#1C1C1C" text-anchor="middle" letter-spacing="3">GOLD MINING</text>
+</svg>

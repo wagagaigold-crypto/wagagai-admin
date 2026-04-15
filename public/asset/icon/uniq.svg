@@ -1,0 +1,11 @@
+<svg width="140" height="33" viewBox="0 0 140 33" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Red sun -->
+  <circle cx="16" cy="9" r="8" fill="#CE1126"/>
+  <!-- Gold mountain -->
+  <polygon points="8,25 16,3 24,25" fill="#FCDC04"/>
+  <!-- Dark mountain -->
+  <polygon points="14,25 22,5 30,25" fill="#1C1C1C"/>
+  <!-- WAGAGAI text -->
+  <text x="36" y="15" font-family="'Arial Black', 'Segoe UI Black', Arial, sans-serif" font-size="11" font-weight="900" fill="#1C1C1C" letter-spacing="1.5">WAGAGAI</text>
+  <text x="36" y="25" font-family="Arial, 'Segoe UI', sans-serif" font-size="5.5" fill="#666666" letter-spacing="2">GOLD MINING</text>
+</svg>
