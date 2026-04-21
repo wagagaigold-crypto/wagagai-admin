@@ -120,11 +120,21 @@ const Certificate: React.FC<CertificateProps> = ({
                       width: "100%",
                     }}
                   >
-                    <CertificateText
-                      sx={{ color: index % 2 === 0 ? "black" : "white" }}
-                    >
-                      {item.value}
-                    </CertificateText>
+                    {item.label === "Certified Essayer" ? (
+                      <Image
+                        src="/wagagai-signature-new.png"
+                        alt="Certified Essayer Signature"
+                        width={120}
+                        height={40}
+                        style={{ width: "120px", height: "auto", objectFit: "contain" }}
+                      />
+                    ) : (
+                      <CertificateText
+                        sx={{ color: index % 2 === 0 ? "black" : "white" }}
+                      >
+                        {item.value}
+                      </CertificateText>
+                    )}
                   </Box>
                 </Grid>
               </Grid>
