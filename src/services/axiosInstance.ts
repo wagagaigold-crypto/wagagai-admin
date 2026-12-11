@@ -7,8 +7,10 @@ const defaultHeader = {
 };
 
 const axiosInstance: AxiosInstance = axios.create({
-  baseURL: process.env.NEXT_PUBLIC_API_URL,
-  timeout: 100000000,
+  // Same-origin path, forwarded to the backend by a rewrite in next.config.mjs.
+  baseURL: "/backend-api",
+  // 90 seconds: enough for the backend to wake up, then fail with an error.
+  timeout: 90000,
 });
 
 axiosInstance.interceptors.request.use(
